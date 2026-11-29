@@ -1,8 +1,8 @@
-# Ssl Exporter
+# SSL Exporter
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/ssl_exporter/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/ssl_exporter/actions/workflows/rpm-build.yml)
 
-Ssl Exporter RPM builds for EL8,EL9 and EL10
+SSL Exporter RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
