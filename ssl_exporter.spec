@@ -4,8 +4,8 @@
 
 Name:    ssl_exporter
 Version: 2.4.3
-Release: 1%{?dist}
-Summary: Prometheus exporter for SSL certificates.
+Release: 2%{?dist}
+Summary: Prometheus exporter for SSL/TLS certificate metrics
 License: ASL 2.0
 URL:     https://github.com/ribbybibby/ssl_exporter
 
@@ -18,7 +18,7 @@ Source3: https://raw.githubusercontent.com/ribbybibby/%{name}/v%{version}/exampl
 Requires(pre): shadow-utils
 
 %description
-Prometehus exporter that exports metrics for certificates collected from TCP
+Prometheus exporter that exports metrics for certificates collected from TCP
 probes, local files or Kubernetes secrets. The metrics are labelled with fields
 from the certificate, which allows for informational dashboards and flexible
 alert routing.
@@ -61,5 +61,8 @@ exit 0
 %config(noreplace) %{_sysconfdir}/prometheus/%{name}.yml
 
 %changelog
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 2.4.3
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 2.4.3-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 2.4.3-1
 - Initial packaging for the 2.4.3 branch
